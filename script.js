@@ -9,8 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
         home: {
           eyebrow: 'Engineering · Design · Innovation',
           lead: 'I’m Jules Derbez, a multidisciplinary creator focused on engineering, design, and practical problem-solving. This portfolio highlights my work across design documentation, product visualization, and project development.',
-          primary: 'View projects', secondary: 'Get in touch', footer: 'Portfolio', social: 'Social links',
-          title: 'Jules Derbez | Portfolio'
+          primary: 'View projects', secondary: 'Get in touch', footer: 'Portfolio', social: 'Social links', title: 'Jules Derbez | Portfolio'
         },
         projects: {
           eyebrow: 'Selected work', heading: 'Projects and case studies', footer: 'Projects',
@@ -26,12 +25,10 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         files: {
           eyebrow: 'Files', heading: 'Downloadable documents', footer: 'Files',
-          names: ['Portfolio Presentation', 'Technical Summary', 'SolidWorks Design'],
-          download: 'Download', title: 'Files | Jules Derbez'
+          names: ['Portfolio Presentation', 'Technical Summary', 'SolidWorks Design'], download: 'Download', title: 'Files | Jules Derbez'
         },
         contact: {
-          eyebrow: 'Contact', heading: 'Contact Jules Derbez', message: 'I’d be happy to hear from you.', footer: 'Contact',
-          title: 'Contact | Jules Derbez'
+          eyebrow: 'Contact', heading: 'Contact Jules Derbez', message: 'I’d be happy to hear from you.', footer: 'Contact', title: 'Contact | Jules Derbez'
         }
       }
     },
@@ -41,8 +38,7 @@ document.addEventListener('DOMContentLoaded', () => {
         home: {
           eyebrow: 'Ingénierie · Design · Innovation',
           lead: 'Je suis Jules Derbez, créateur pluridisciplinaire passionné par l’ingénierie, le design et la résolution de problèmes concrets. Ce portfolio présente mes travaux en documentation technique, visualisation de produits et développement de projets.',
-          primary: 'Voir les projets', secondary: 'Me contacter', footer: 'Portfolio', social: 'Liens sociaux',
-          title: 'Jules Derbez | Portfolio'
+          primary: 'Voir les projets', secondary: 'Me contacter', footer: 'Portfolio', social: 'Liens sociaux', title: 'Jules Derbez | Portfolio'
         },
         projects: {
           eyebrow: 'Réalisations', heading: 'Projets et études de cas', footer: 'Projets',
@@ -58,12 +54,10 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         files: {
           eyebrow: 'Documents', heading: 'Documents à télécharger', footer: 'Documents',
-          names: ['Présentation du portfolio', 'Résumé technique', 'Conception SolidWorks'],
-          download: 'Télécharger', title: 'Documents | Jules Derbez'
+          names: ['Présentation du portfolio', 'Résumé technique', 'Conception SolidWorks'], download: 'Télécharger', title: 'Documents | Jules Derbez'
         },
         contact: {
-          eyebrow: 'Contact', heading: 'Contacter Jules Derbez', message: 'N’hésitez pas à me contacter.', footer: 'Contact',
-          title: 'Contact | Jules Derbez'
+          eyebrow: 'Contact', heading: 'Contacter Jules Derbez', message: 'N’hésitez pas à me contacter.', footer: 'Contact', title: 'Contact | Jules Derbez'
         }
       }
     }
@@ -73,21 +67,24 @@ document.addEventListener('DOMContentLoaded', () => {
   style.textContent = `
     .nav { gap: 18px; }
     .nav-controls { display: flex; align-items: center; gap: 8px; margin-left: auto; }
-    .switch-group { display: inline-flex; align-items: center; gap: 2px; padding: 3px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); }
-    .switch-group button { min-height: 30px; padding: 0 9px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); font: inherit; font-size: .66rem; font-weight: 700; cursor: pointer; transition: background .2s ease, color .2s ease; }
-    .switch-group button[aria-pressed="true"] { background: var(--primary); color: #fff; }
-    .switch-group button:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
-    html[data-theme="dark"] { color-scheme: dark; --bg: #111827; --bg-soft: #1f2937; --panel: #1f2937; --panel-strong: #273449; --line: rgba(226, 232, 240, .16); --text: #f3f4f6; --muted: #c0c8d4; --primary: #7db1ff; --primary-soft: rgba(125, 177, 255, .13); --accent: #7db1ff; --shadow: 0 10px 24px rgba(0, 0, 0, .24); }
-    html[data-theme="dark"] body { background: linear-gradient(180deg, #1a2433 0, transparent 220px), var(--bg); }
-    html[data-theme="dark"] .topbar { background: rgba(17, 24, 39, .9); }
-    html[data-theme="dark"] .section.alt { background: rgba(255, 255, 255, .025); }
-    html[data-theme="dark"] .project-card, html[data-theme="dark"] .file-item, html[data-theme="dark"] .contact-box, html[data-theme="dark"] .button.secondary { background: var(--panel); }
-    html[data-theme="dark"] .footer { background: rgba(17, 24, 39, .72); }
-    html[data-theme="dark"] .button.primary { color: #111827; }
-    html[data-theme="dark"] .button.primary:hover { background: #a4c9ff; }
-    html[data-theme="dark"] .project-card a:hover, html[data-theme="dark"] .file-item a:hover, html[data-theme="dark"] .contact-links a:hover { color: #a4c9ff; }
+    .segmented-switch { --switch-count: 2; position: relative; isolation: isolate; display: grid; grid-template-columns: repeat(2, minmax(36px, 1fr)); align-items: center; min-height: 38px; padding: 3px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--muted); font: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+    .segmented-switch::before { content: ''; position: absolute; z-index: -1; top: 3px; bottom: 3px; left: 3px; width: calc((100% - 6px) / 2); border-radius: 999px; background: var(--primary); transform: translateX(0); transition: transform .28s cubic-bezier(.2,.8,.2,1); }
+    .segmented-switch[data-value='en']::before, .segmented-switch[data-value='dark']::before { transform: translateX(100%); }
+    .switch-option { display: grid; place-items: center; min-width: 36px; min-height: 30px; padding: 0 7px; color: var(--muted); font-size: .68rem; font-weight: 700; line-height: 1; transition: color .2s ease; }
+    .segmented-switch[data-value='fr'] .switch-option[data-option='fr'], .segmented-switch[data-value='en'] .switch-option[data-option='en'], .segmented-switch[data-value='light'] .switch-option[data-option='light'], .segmented-switch[data-value='dark'] .switch-option[data-option='dark'] { color: #fff; }
+    .segmented-switch:focus-visible { outline: 3px solid rgba(59, 130, 246, .4); outline-offset: 3px; }
+    html[data-theme='dark'] { color-scheme: dark; --bg: #111827; --bg-soft: #1f2937; --panel: #1f2937; --panel-strong: #273449; --line: rgba(226, 232, 240, .16); --text: #f3f4f6; --muted: #c0c8d4; --primary: #7db1ff; --primary-soft: rgba(125, 177, 255, .13); --accent: #7db1ff; --shadow: 0 10px 24px rgba(0, 0, 0, .24); }
+    html[data-theme='dark'] body { background: linear-gradient(180deg, #1a2433 0, transparent 220px), var(--bg); }
+    html[data-theme='dark'] .topbar { background: rgba(17, 24, 39, .9); }
+    html[data-theme='dark'] .section.alt { background: rgba(255, 255, 255, .025); }
+    html[data-theme='dark'] .project-card, html[data-theme='dark'] .file-item, html[data-theme='dark'] .contact-box, html[data-theme='dark'] .button.secondary { background: var(--panel); }
+    html[data-theme='dark'] .footer { background: rgba(17, 24, 39, .72); }
+    html[data-theme='dark'] .button.primary { color: #111827; }
+    html[data-theme='dark'] .button.primary:hover { background: #a4c9ff; }
+    html[data-theme='dark'] .project-card a:hover, html[data-theme='dark'] .file-item a:hover, html[data-theme='dark'] .contact-links a:hover { color: #a4c9ff; }
     @media (max-width: 780px) { .nav-controls { margin-left: 0; } }
-    @media (max-width: 520px) { .nav-controls { gap: 6px; } .switch-group button { padding: 0 8px; } }
+    @media (max-width: 520px) { .nav-controls { gap: 6px; } .segmented-switch { grid-template-columns: repeat(2, minmax(32px, 1fr)); } .switch-option { min-width: 32px; padding: 0 6px; } }
+    @media (prefers-reduced-motion: reduce) { .segmented-switch::before, .switch-option { transition: none; } }
   `;
   document.head.appendChild(style);
 
@@ -97,22 +94,19 @@ document.addEventListener('DOMContentLoaded', () => {
   const controls = document.createElement('div');
   controls.className = 'nav-controls';
   controls.innerHTML = `
-    <div class="switch-group" role="group" aria-label="Language / Langue">
-      <button type="button" data-language="fr" aria-pressed="false" aria-label="Français">FR</button>
-      <button type="button" data-language="en" aria-pressed="true" aria-label="English">EN</button>
-    </div>
-    <div class="switch-group" role="group" aria-label="Color theme / Thème de couleur">
-      <button type="button" data-theme-choice="light" aria-pressed="true" aria-label="Light theme / Thème clair">☀</button>
-      <button type="button" data-theme-choice="dark" aria-pressed="false" aria-label="Dark theme / Thème foncé">☾</button>
-    </div>`;
+    <button class="segmented-switch" type="button" role="switch" data-control="language" data-value="en" aria-checked="true" aria-label="Language: English. Click to switch to French">
+      <span class="switch-option" data-option="fr">FR</span><span class="switch-option" data-option="en">EN</span>
+    </button>
+    <button class="segmented-switch" type="button" role="switch" data-control="theme" data-value="light" aria-checked="false" aria-label="Theme: light. Click to switch to dark">
+      <span class="switch-option" data-option="light">☀</span><span class="switch-option" data-option="dark">☾</span>
+    </button>`;
   nav.appendChild(controls);
 
   const path = location.pathname.split('/').pop() || 'index.html';
   const pageKey = path === 'projects.html' ? 'projects' : path === 'files.html' ? 'files' : path === 'contact.html' ? 'contact' : 'home';
-  const pageContent = translations.en.page[pageKey];
   const navLinks = [...document.querySelectorAll('.nav-links a')];
-  const langButtons = [...controls.querySelectorAll('[data-language]')];
-  const themeButtons = [...controls.querySelectorAll('[data-theme-choice]')];
+  const languageSwitch = controls.querySelector('[data-control="language"]');
+  const themeSwitch = controls.querySelector('[data-control="theme"]');
 
   function setText(selector, value) {
     const node = document.querySelector(selector);
@@ -157,18 +151,23 @@ document.addEventListener('DOMContentLoaded', () => {
       setText('.section-heading h1', data.page.contact.heading);
       setText('.contact-box .about-copy', data.page.contact.message);
     }
-    langButtons.forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.language === language)));
+
+    languageSwitch.dataset.value = language;
+    languageSwitch.setAttribute('aria-checked', String(language === 'en'));
+    languageSwitch.setAttribute('aria-label', `Language: ${language === 'en' ? 'English' : 'French'}. Click to switch to ${language === 'en' ? 'French' : 'English'}`);
     try { localStorage.setItem('portfolio-language', language); } catch (_) { /* Storage may be disabled. */ }
   }
 
   function applyTheme(theme) {
     document.documentElement.dataset.theme = theme;
-    themeButtons.forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.themeChoice === theme)));
+    themeSwitch.dataset.value = theme;
+    themeSwitch.setAttribute('aria-checked', String(theme === 'dark'));
+    themeSwitch.setAttribute('aria-label', `Theme: ${theme}. Click to switch to ${theme === 'light' ? 'dark' : 'light'}`);
     try { localStorage.setItem('portfolio-theme', theme); } catch (_) { /* Storage may be disabled. */ }
   }
 
-  langButtons.forEach((button) => button.addEventListener('click', () => applyLanguage(button.dataset.language)));
-  themeButtons.forEach((button) => button.addEventListener('click', () => applyTheme(button.dataset.themeChoice)));
+  languageSwitch.addEventListener('click', () => applyLanguage(languageSwitch.dataset.value === 'en' ? 'fr' : 'en'));
+  themeSwitch.addEventListener('click', () => applyTheme(themeSwitch.dataset.value === 'dark' ? 'light' : 'dark'));
 
   let language = 'en';
   let theme = 'light';
