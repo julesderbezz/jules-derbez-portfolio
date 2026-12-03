@@ -6,14 +6,6 @@
     <meta name="description" content="Selected projects by Jules Derbez." />
     <title>Projects | Jules Derbez</title>
     <link rel="stylesheet" href="style.css" />
-    <style>
-      .dartboard-project { grid-column: span 2; }
-      .dartboard-layout { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 24px; align-items: center; }
-      .dartboard-image { width: 100%; max-height: 430px; object-fit: contain; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
-      .project-card .project-link { display: inline-flex; margin-top: 2px; color: var(--primary); font-weight: 700; }
-      .project-card .project-link:hover { text-decoration: underline; }
-      @media (max-width: 780px) { .dartboard-project { grid-column: auto; } .dartboard-layout { grid-template-columns: 1fr; } }
-    </style>
   </head>
   <body>
     <div class="page-shell">
@@ -24,43 +16,13 @@
       <main class="section alt"><div class="container">
         <div class="section-heading"><p class="eyebrow">Selected work</p><h1>Projects and case studies</h1></div>
         <div class="project-grid">
-          <article class="project-card">
-            <div class="project-header"><span class="tag">PowerPoint</span><span class="dot"></span></div>
-            <h3>Design Presentation</h3>
-            <p>Visual storytelling for technical ideas, product narratives, and project concept communication.</p>
-            <a class="project-link" href="contact.html">Open project →</a>
-          </article>
-          <article class="project-card">
-            <div class="project-header"><span class="tag">Word</span><span class="dot"></span></div>
-            <h3>Technical Report</h3>
-            <p>Structured documentation covering analysis, process, findings, and decision-making.</p>
-            <a class="project-link" href="contact.html">Open project →</a>
-          </article>
-          <article class="project-card dartboard-project">
-            <div class="project-header"><span class="tag">SolidWorks</span><span class="dot"></span></div>
-            <div class="dartboard-layout">
-              <div>
-                <h3>Cible de fléchettes escamotable</h3>
-                <p>Conception mécanique et étude du système.</p>
-                <a class="project-link" href="https://drive.google.com/drive/folders/1qQsGQdyGymlroSEjVWBCL9ShL-gKXJT U0?usp=sharing" target="_blank" rel="noreferrer">Voir le projet →</a>
-              </div>
-              <img class="dartboard-image" src="cibleflechette.png" alt="Cible de fléchettes escamotable montée dans son châssis mécanique" />
-            </div>
-          </article>
-          <article class="project-card">
-            <div class="project-header"><span class="tag">TIPE</span><span class="dot"></span></div>
-            <h3>TIPE</h3>
-            <p>Projet TIPE — document et présentation de recherche scientifique.</p>
-            <a class="project-link" href="https://drive.google.com/file/d/101gfV4jg nbd7Wv5uXkZh19UkXg7Wo_-w/view?usp=sharing" target="_blank" rel="noreferrer">Open project →</a>
-          </article>
-          <article class="project-card">
-            <div class="project-header"><span class="tag">Prototype</span><span class="dot"></span></div>
-            <h3>Systems Thinking</h3>
-            <p>Iterative concept development connecting design constraints, user value, and execution.</p>
-            <a class="project-link" href="contact.html">Open project →</a>
-          </article>
+          <article class="project-card"><div class="project-header"><span class="tag">PowerPoint</span><span class="dot"></span></div><h3>Design Presentation</h3><p>Visual storytelling for technical ideas, product narratives, and project concept communication.</p><a href="#contact">Open project →</a></article>
+          <article class="project-card"><div class="project-header"><span class="tag">Word</span><span class="dot"></span></div><h3>Technical Report</h3><p>Structured documentation covering analysis, process, findings, and decision-making.</p><a href="#contact">Open project →</a></article>
+          <article class="project-card"><div class="project-header"><span class="tag">SolidWorks</span><span class="dot"></span></div><h3>Cible de fléchettes escamotable</h3><p>Conception mécanique et étude du système.</p><img src="images/cible-flechette/cibleflechette.png" alt="Cible de fléchettes escamotable montée dans son châssis mécanique" style="width:100%;max-height:260px;object-fit:contain;margin:12px 0;border-radius:10px;border:1px solid var(--line);background:#fff;" /><a href="https://drive.google.com/drive/folders/1qQsGQdyGymlroSEjVWBCL9ShL-gKXJTU0?usp=sharing" target="_blank" rel="noreferrer">Voir le projet →</a></article>
+          <article class="project-card"><div class="project-header"><span class="tag">TIPE</span><span class="dot"></span></div><h3>TIPE</h3><p>Projet TIPE — document et présentation de recherche scientifique.</p><a href="https://drive.google.com/file/d/101gfV4jg nbd7Wv5uXkZh19UkXg7Wo_-w/view?usp=sharing" target="_blank" rel="noreferrer">Open project →</a></article>
+          <article class="project-card"><div class="project-header"><span class="tag">Prototype</span><span class="dot"></span></div><h3>Systems Thinking</h3><p>Iterative concept development connecting design constraints, user value, and execution.</p><a href="#contact">Open project →</a></article>
         </div>
-        <p class="about-copy" style="margin-top: 24px">For project details, <a href="contact.html"><strong>get in touch →</strong></a></p>
+        <p id="contact" class="about-copy" style="margin-top: 24px">For project details, <a href="contact.html"><strong>get in touch →</strong></a></p>
       </div></main>
       <footer class="footer"><div class="container footer-row"><p>© <span id="year"></span> Jules Derbez</p><p>Projects</p></div></footer>
     </div>
