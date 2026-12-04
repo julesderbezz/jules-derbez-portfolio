@@ -4,11 +4,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const translations = {
     en: {
-      nav: ['Projects', 'Files', 'Contact'],
+      nav: ['Projects', 'Files', 'Career', 'Contact'],
       page: {
         home: {
           eyebrow: 'Engineering · Design · Innovation',
-          lead: 'I’m Jules Derbez, a multidisciplinary creator focused on engineering, design, and practical problem-solving. This portfolio highlights my work across design documentation, product visualization, and project development.',
+          lead: 'I’m Jules Derbez, a multidisciplinary creator focused on engineering, design, and practical problem-solving. This portfolio highlights my work across design documentation, product ideas, and technical projects.',
           primary: 'View projects', secondary: 'Get in touch', footer: 'Portfolio', social: 'Social links', title: 'Jules Derbez | Portfolio'
         },
         projects: {
@@ -33,11 +33,11 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     },
     fr: {
-      nav: ['Projets', 'Documents', 'Contact'],
+      nav: ['Projets', 'Documents', 'Parcours', 'Contact'],
       page: {
         home: {
           eyebrow: 'Ingénierie · Design · Innovation',
-          lead: 'Je suis Jules Derbez, créateur pluridisciplinaire passionné par l’ingénierie, le design et la résolution de problèmes concrets. Ce portfolio présente mes travaux en documentation technique, visualisation de produits et développement de projets.',
+          lead: 'Je suis Jules Derbez, créateur pluridisciplinaire passionné par l’ingénierie, le design et la résolution de problèmes concrets. Ce portfolio présente mes travaux en documentation de conception, idées de produits et projets techniques.',
           primary: 'Voir les projets', secondary: 'Me contacter', footer: 'Portfolio', social: 'Liens sociaux', title: 'Jules Derbez | Portfolio'
         },
         projects: {
@@ -67,13 +67,13 @@ document.addEventListener('DOMContentLoaded', () => {
   style.textContent = `
     .nav { gap: 18px; }
     .nav-controls { display: flex; align-items: center; gap: 8px; margin-left: auto; }
-    .segmented-switch { --switch-count: 2; position: relative; isolation: isolate; display: grid; grid-template-columns: repeat(2, minmax(36px, 1fr)); align-items: center; min-height: 38px; padding: 3px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--muted); font: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; }
-    .segmented-switch::before { content: ''; position: absolute; z-index: -1; top: 3px; bottom: 3px; left: 3px; width: calc((100% - 6px) / 2); border-radius: 999px; background: var(--primary); transform: translateX(0); transition: transform .28s cubic-bezier(.2,.8,.2,1); }
+    .segmented-switch { --switch-count: 2; position: relative; isolation: isolate; display: grid; grid-template-columns: repeat(2, minmax(36px, 1fr)); align-items: center; min-height: 38px; padding: 3px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); cursor: pointer; }
+    .segmented-switch::before { content: ''; position: absolute; z-index: -1; top: 3px; bottom: 3px; left: 3px; width: calc((100% - 6px) / 2); border-radius: 999px; background: var(--primary); transition: transform .2s ease; }
     .segmented-switch[data-value='en']::before, .segmented-switch[data-value='dark']::before { transform: translateX(100%); }
     .switch-option { display: grid; place-items: center; min-width: 36px; min-height: 30px; padding: 0 7px; color: var(--muted); font-size: .68rem; font-weight: 700; line-height: 1; transition: color .2s ease; }
     .segmented-switch[data-value='fr'] .switch-option[data-option='fr'], .segmented-switch[data-value='en'] .switch-option[data-option='en'], .segmented-switch[data-value='light'] .switch-option[data-option='light'], .segmented-switch[data-value='dark'] .switch-option[data-option='dark'] { color: #fff; }
     .segmented-switch:focus-visible { outline: 3px solid rgba(59, 130, 246, .4); outline-offset: 3px; }
-    html[data-theme='dark'] { color-scheme: dark; --bg: #111827; --bg-soft: #1f2937; --panel: #1f2937; --panel-strong: #273449; --line: rgba(226, 232, 240, .16); --text: #f3f4f6; --muted: #c0c8d4; --primary: #7db1ff; --primary-soft: rgba(125, 177, 255, .13); --accent: #7db1ff; --shadow: 0 10px 24px rgba(0, 0, 0, .24); }
+    html[data-theme='dark'] { color-scheme: dark; --bg: #111827; --bg-soft: #1f2937; --panel: #1f2937; --panel-strong: #273449; --line: rgba(226, 232, 240, .16); --text: #f3f4f6; --muted: #c0c8d4; --primary: #7db2ff; }
     html[data-theme='dark'] body { background: linear-gradient(180deg, #1a2433 0, transparent 220px), var(--bg); }
     html[data-theme='dark'] .topbar { background: rgba(17, 24, 39, .9); }
     html[data-theme='dark'] .section.alt { background: rgba(255, 255, 255, .025); }
