@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
       page: {
         home: {
           eyebrow: 'Engineering · Design · Innovation',
-          lead: 'I’m Jules Derbez, a multidisciplinary creator focused on engineering, design, and practical problem-solving. This portfolio highlights my work across design documentation, product ideas, and technical projects.',
+          lead: 'I’m Jules Derbez, a student in engineering. This portfolio highlights my work across design documentation, product ideas, and technical projects.',
           primary: 'View projects', secondary: 'Get in touch', footer: 'Portfolio', social: 'Social links', title: 'Jules Derbez | Portfolio'
         },
         projects: {
