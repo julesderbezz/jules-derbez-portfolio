@@ -20,12 +20,12 @@ Pages and their page-specific assets are grouped by section:
 - `files/` — downloadable files page, styles, and `documents/`
 - `career/` — career page and styles
 - `contact/` — contact page and styles
-- `assets/` — shared styles and scripts used across pages
+- `general/` — shared styles and scripts used across pages
 
 The home page remains at the repository root as `index.html` for GitHub Pages.
 Place downloads in `files/documents/` and images alongside the page that uses
 them, then update that page's relative links. Shared navigation, theme, language,
-and footer behavior lives in `assets/js/`.
+and footer behavior lives in `general/js/`.
 The original root-level page URLs redirect to their new section folders.
 
 This site is intentionally lightweight and static so it can be changed quickly before moving to a custom domain or deployment platform.
