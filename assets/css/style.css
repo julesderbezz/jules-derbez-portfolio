@@ -43,7 +43,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid rgba(59, 130, 246, .4
 .hero-grid.hero-home { grid-template-columns: minmax(0, 1fr); }
 .hero-home .hero-copy { max-width: 780px; }
 .eyebrow { margin: 0 0 20px; color: var(--primary); font-size: .68rem; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
-.hero h1, .section-heading h2, .contact-box h2 { margin: 0; letter-spacing: -.07em; line-height: .98; }
+.hero h1, .section-heading h2 { margin: 0; letter-spacing: -.07em; line-height: .98; }
 .hero h1 { font-size: clamp(2.9rem, 5vw, 5.2rem); max-width: 720px; }
 .lead { margin-top: 20px; max-width: 640px; color: var(--muted); font-size: 1rem; }
 .cta-row { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
@@ -61,35 +61,15 @@ a:focus-visible, button:focus-visible { outline: 3px solid rgba(59, 130, 246, .4
 .section-heading { margin-bottom: 28px; }
 .section-heading h1, .section-heading h2 { font-size: clamp(2rem, 3vw, 2.9rem); }
 .about-copy { margin: 0; color: var(--muted); font-size: 1.02rem; }
-.project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
-.project-card { padding: 20px 18px; border: 1px solid var(--line); border-radius: 18px; background: var(--panel); box-shadow: 0 4px 14px rgba(23, 23, 23, .025); transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease; }
-.project-card:hover, .project-card:focus-within { transform: translateY(-2px); border-color: rgba(59, 130, 246, .45); box-shadow: var(--shadow); }
-.project-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
-.tag { display: inline-flex; align-items: center; min-height: 28px; padding: 0 10px; border: 1px solid rgba(59, 130, 246, .2); border-radius: 999px; background: var(--primary-soft); color: var(--primary); font-size: .7rem; }
-.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--primary); }
-.project-card h3 { margin: 0 0 10px; font-size: 1.25rem; letter-spacing: -.05em; }
-.project-card p { margin: 0 0 16px; color: var(--muted); }
-.project-card a, .file-item a, .contact-links a { font-weight: 700; color: var(--primary); }
-.project-card a:hover, .file-item a:hover, .contact-links a:hover { color: #1d4ed8; }
-.file-list { display: grid; gap: 14px; }
-.file-item { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 20px 18px; border: 1px solid var(--line); border-radius: 16px; background: var(--panel); box-shadow: 0 4px 14px rgba(23, 23, 23, .025); }
-.file-item h3 { margin: 8px 0 0; font-size: 1rem; letter-spacing: -.03em; }
-.file-type { display: inline-block; padding: 3px 8px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel-strong); color: var(--muted); font-size: .66rem; letter-spacing: .04em; }
-.contact-section { padding-bottom: 96px; }
-.contact-box { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 28px 24px; border: 1px solid var(--line); border-radius: 18px; background: #fff; box-shadow: var(--shadow); }
-.contact-links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 16px; color: var(--muted); font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; }
 .footer { border-top: 1px solid var(--line); background: rgba(255, 255, 255, .72); }
 .footer-row { display: flex; align-items: center; justify-content: space-between; min-height: 72px; color: var(--muted); font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; }
 @media (max-width: 780px) {
-  .hero-grid, .project-grid, .contact-box { grid-template-columns: 1fr; display: grid; }
+  .hero-grid { grid-template-columns: 1fr; display: grid; }
   .nav { flex-direction: column; justify-content: center; gap: 12px; padding: 16px 0; }
   .nav-links { justify-content: center; flex-wrap: wrap; }
   .hero { padding-top: 70px; }
-  .file-item, .contact-box { flex-direction: column; align-items: flex-start; }
-  .contact-links { justify-content: flex-start; }
 }
 @media (max-width: 520px) {
-  .project-grid { grid-template-columns: 1fr; }
   .button { width: 100%; }
   .cta-row { flex-direction: column; }
 }

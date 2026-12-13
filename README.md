@@ -14,12 +14,19 @@ Then visit `http://localhost:8000`.
 
 ## Customization
 
-Update these parts in `index.html`:
-- personal name and title
-- project descriptions
-- file links and download buttons
-- email and social profile URLs
-- contact information
+Pages and their page-specific assets are grouped by section:
+
+- `projects/` — project page, styles, and project images
+- `files/` — downloadable files page, styles, and `documents/`
+- `career/` — career page and styles
+- `contact/` — contact page and styles
+- `assets/` — shared styles and scripts used across pages
+
+The home page remains at the repository root as `index.html` for GitHub Pages.
+Place downloads in `files/documents/` and images alongside the page that uses
+them, then update that page's relative links. Shared navigation, theme, language,
+and footer behavior lives in `assets/js/`.
+The original root-level page URLs redirect to their new section folders.
 
 This site is intentionally lightweight and static so it can be changed quickly before moving to a custom domain or deployment platform.
 

@@ -1,0 +1,9 @@
+.file-list { display: grid; gap: 14px; }
+.file-item { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 20px 18px; border: 1px solid var(--line); border-radius: 16px; background: var(--panel); box-shadow: 0 4px 14px rgba(23, 23, 23, .025); }
+.file-item h3 { margin: 8px 0 0; font-size: 1rem; letter-spacing: -.03em; }
+.file-item a { font-weight: 700; color: var(--primary); }
+.file-item a:hover { color: #1d4ed8; }
+.file-type { display: inline-block; padding: 3px 8px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel-strong); color: var(--muted); font-size: .66rem; letter-spacing: .04em; }
+@media (max-width: 780px) {
+  .file-item { flex-direction: column; align-items: flex-start; }
+}

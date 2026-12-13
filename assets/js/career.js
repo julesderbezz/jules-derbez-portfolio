@@ -45,9 +45,9 @@ document.addEventListener('DOMContentLoaded', () => {
       if (contact) {
         const lead = french ? 'Pour en savoir plus sur les projets, ' : 'For project details, ';
         const linkText = french ? 'contactez-moi →' : 'get in touch →';
-        contact.innerHTML = `${lead}<a href="contact.html"><strong>${linkText}</strong></a>`;
+        contact.innerHTML = `${lead}<a href="../contact/contact.html"><strong>${linkText}</strong></a>`;
       }
-      const careerLink = document.querySelector('.nav-links a[href="career.html"]');
+      const careerLink = document.querySelector('.nav-links a[href="../career/career.html"]');
       if (careerLink) careerLink.textContent = french ? 'Parcours' : 'Career';
       const nav = document.querySelector('.nav');
       if (nav) nav.setAttribute('aria-label', french ? 'Navigation principale' : 'Main navigation');
@@ -69,7 +69,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (nav) nav.setAttribute('aria-label', data.navLabel);
     const careerLink = document.querySelector('.nav-links a[href="career.html"]');
     if (careerLink) careerLink.textContent = data.careerNav;
-    const contactLink = document.querySelector('.nav-links a[href="contact.html"]');
+    const contactLink = document.querySelector('.nav-links a[href="../contact/contact.html"]');
     if (contactLink) contactLink.textContent = data.contactNav;
     const social = document.querySelector('.career-social');
     if (social) social.setAttribute('aria-label', data.socialAria);

@@ -1,0 +1,22 @@
+/* Project-specific media and links */
+.project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.project-card { padding: 20px 18px; border: 1px solid var(--line); border-radius: 18px; background: var(--panel); box-shadow: 0 4px 14px rgba(23, 23, 23, .025); transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease; }
+.project-card:hover, .project-card:focus-within { transform: translateY(-2px); border-color: rgba(59, 130, 246, .45); box-shadow: var(--shadow); }
+.project-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+.tag { display: inline-flex; align-items: center; min-height: 28px; padding: 0 10px; border: 1px solid rgba(59, 130, 246, .2); border-radius: 999px; background: var(--primary-soft); color: var(--primary); font-size: .7rem; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--primary); }
+.project-card h3 { margin: 0 0 10px; font-size: 1.25rem; letter-spacing: -.05em; }
+.project-card p { margin: 0 0 16px; color: var(--muted); }
+.project-card a { font-weight: 700; color: var(--primary); }
+.project-card a:hover { color: #1d4ed8; }
+.project-image { width: 100%; max-height: 360px; margin: 16px 0 0; border: 1px solid var(--line); border-radius: 12px; object-fit: contain; background: var(--panel); }
+.dartboard-card h3 { margin: 0 0 8px; }
+.dartboard-card p { margin-bottom: 10px; }
+.project-link { display: inline-flex; margin-top: 2px; color: var(--primary); font-weight: 700; }
+.project-link:hover { color: #1d4ed8; text-decoration: underline; }
+.project-contact { margin: 24px 0 0; color: var(--muted); }
+.project-contact a { color: var(--primary); font-weight: 700; }
+.project-contact a:hover { color: #1d4ed8; }
+@media (max-width: 780px) {
+  .project-grid { grid-template-columns: 1fr; }
+}
