@@ -13,9 +13,9 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         projects: {
           eyebrow: 'Selected work', heading: 'Projects and case studies', footer: 'Projects',
-          titles: ['Design Presentation', 'Technical Report', 'Cible de fléchettes escamotable', 'TIPE', 'Systems Thinking'],
+          titles: ['Remote-controlled and autonomous mobile parcel collection robot', 'Technical Report', 'Cible de fléchettes escamotable', 'TIPE', 'Systems Thinking'],
           descriptions: [
-            'Visual storytelling for technical concepts and product ideas.',
+            'A mobile robot designed to collect parcels under remote control or autonomously.',
             'Structured documentation covering analysis, methods, and results.',
             'Mechanical design of a retractable dartboard.',
             'Research project and presentation exploring a scientific question.',
@@ -42,9 +42,9 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         projects: {
           eyebrow: 'Réalisations', heading: 'Projets et études de cas', footer: 'Projets',
-          titles: ['Présentation de design', 'Rapport technique', 'Cible de fléchettes escamotable', 'TIPE', 'Approche systémique'],
+          titles: ['Robot mobile télécommandé et autonome de collecte de colis', 'Rapport technique', 'Cible de fléchettes escamotable', 'TIPE', 'Approche systémique'],
           descriptions: [
-            'Mise en récit visuelle de concepts techniques et d’idées de produits.',
+            'Robot mobile conçu pour se déplacer de façon télécommandée ou autonome et collecter des colis.',
             'Documentation structurée présentant l’analyse, la méthode et les résultats.',
             'Conception mécanique d’une cible de fléchettes escamotable.',
             'Projet de recherche et présentation autour d’une problématique scientifique.',
@@ -136,6 +136,9 @@ document.addEventListener('DOMContentLoaded', () => {
       });
       document.querySelectorAll('.project-card p').forEach((node, index) => {
         if (data.page.projects.descriptions[index]) node.textContent = data.page.projects.descriptions[index];
+      });
+      document.querySelectorAll('.project-image[data-alt-en][data-alt-fr]').forEach((image) => {
+        image.alt = language === 'fr' ? image.dataset.altFr : image.dataset.altEn;
       });
       setText('#contact', data.page.projects.contact);
     } else if (pageKey === 'files') {
