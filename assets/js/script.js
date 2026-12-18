@@ -13,10 +13,10 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         projects: {
           eyebrow: 'Selected work', heading: 'Projects and case studies', footer: 'Projects',
-          titles: ['Remote-controlled and autonomous mobile parcel collection robot', 'Technical Report', 'Cible de fléchettes escamotable', 'Modeling the Toutatis attraction (Parc Astérix)', 'Systems Thinking'],
+          titles: ['Remote-controlled and autonomous mobile parcel collection robot', 'Automated budget variance visualization tool (internship)', 'Cible de fléchettes escamotable', 'Modeling the Toutatis attraction (Parc Astérix)', 'Systems Thinking'],
           descriptions: [
             'A mobile robot designed to collect parcels under remote control or autonomously.',
-            'Structured documentation covering analysis, methods, and results.',
+            'Development of an automated budget variance visualization tool during an internship.',
             'Mechanical design of a retractable dartboard.',
             'Study and replication of an LSM-type magnetic launch system.',
             'Iterative concept development connecting requirements, design, and prototyping.'
@@ -42,10 +42,10 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         projects: {
           eyebrow: 'Réalisations', heading: 'Projets et études de cas', footer: 'Projets',
-          titles: ['Robot mobile télécommandé et autonome de collecte de colis', 'Rapport technique', 'Cible de fléchettes escamotable', 'Modélisation de l’attraction Toutatis (Parc Astérix)', 'Approche systémique'],
+          titles: ['Robot mobile télécommandé et autonome de collecte de colis', 'Création d’un outil de visualisation automatisant l’analyse des écarts budgétaires (stage)', 'Cible de fléchettes escamotable', 'Modélisation de l’attraction Toutatis (Parc Astérix)', 'Approche systémique'],
           descriptions: [
             'Robot mobile conçu pour se déplacer de façon télécommandée ou autonome et collecter des colis.',
-            'Documentation structurée présentant l’analyse, la méthode et les résultats.',
+            'Création d’un outil automatisé de visualisation des écarts budgétaires lors d’un stage.',
             'Conception mécanique d’une cible de fléchettes escamotable.',
             'Étude et reproduction d’un lanceur magnétique de type LSM.',
             'Développement itératif d’un concept reliant besoins, conception et prototypage.'
