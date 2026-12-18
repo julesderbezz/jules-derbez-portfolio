@@ -13,12 +13,12 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         projects: {
           eyebrow: 'Selected work', heading: 'Projects and case studies', footer: 'Projects',
-          titles: ['Remote-controlled and autonomous mobile parcel collection robot', 'Technical Report', 'Cible de fléchettes escamotable', 'TIPE', 'Systems Thinking'],
+          titles: ['Remote-controlled and autonomous mobile parcel collection robot', 'Technical Report', 'Cible de fléchettes escamotable', 'Modeling the Toutatis attraction (Parc Astérix)', 'Systems Thinking'],
           descriptions: [
             'A mobile robot designed to collect parcels under remote control or autonomously.',
             'Structured documentation covering analysis, methods, and results.',
             'Mechanical design of a retractable dartboard.',
-            'Research project and presentation exploring a scientific question.',
+            'Study and replication of an LSM-type magnetic launch system.',
             'Iterative concept development connecting requirements, design, and prototyping.'
           ],
           contact: 'For project details, get in touch →', title: 'Projects | Jules Derbez'
@@ -42,12 +42,12 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         projects: {
           eyebrow: 'Réalisations', heading: 'Projets et études de cas', footer: 'Projets',
-          titles: ['Robot mobile télécommandé et autonome de collecte de colis', 'Rapport technique', 'Cible de fléchettes escamotable', 'TIPE', 'Approche systémique'],
+          titles: ['Robot mobile télécommandé et autonome de collecte de colis', 'Rapport technique', 'Cible de fléchettes escamotable', 'Modélisation de l’attraction Toutatis (Parc Astérix)', 'Approche systémique'],
           descriptions: [
             'Robot mobile conçu pour se déplacer de façon télécommandée ou autonome et collecter des colis.',
             'Documentation structurée présentant l’analyse, la méthode et les résultats.',
             'Conception mécanique d’une cible de fléchettes escamotable.',
-            'Projet de recherche et présentation autour d’une problématique scientifique.',
+            'Étude et reproduction d’un lanceur magnétique de type LSM.',
             'Développement itératif d’un concept reliant besoins, conception et prototypage.'
           ],
           contact: 'Pour en savoir plus sur les projets, contactez-moi →', title: 'Projets | Jules Derbez'
