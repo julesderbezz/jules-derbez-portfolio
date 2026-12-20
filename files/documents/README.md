@@ -1,2 +1,2 @@
-Place downloadable documents in this folder. Add a link to each file from
-`files.html`, using a relative path such as `documents/my-project.pdf`.
+Place downloadable documents you want to share in this folder. Link to each
+document from the relevant page with a descriptive link.

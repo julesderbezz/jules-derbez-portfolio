@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const translations = {
     en: {
-      nav: ['Projects', 'Files', 'Career', 'Contact'],
+      nav: ['Projects', 'Skills', 'Career', 'Contact'],
       page: {
         home: {
           eyebrow: 'Engineering · Design · Innovation',
@@ -23,9 +23,8 @@ document.addEventListener('DOMContentLoaded', () => {
           ],
           contact: 'For project details, get in touch →', title: 'Projects | Jules Derbez'
         },
-        files: {
-          eyebrow: 'Files', heading: 'Downloadable documents', footer: 'Files',
-          names: ['Portfolio Presentation', 'Technical Summary', 'SolidWorks Design'], download: 'Download', title: 'Files | Jules Derbez'
+        skills: {
+          eyebrow: 'Skills', heading: 'Technical skills', footer: 'Skills', title: 'Skills | Jules Derbez'
         },
         contact: {
           eyebrow: 'Contact', heading: 'Contact Jules Derbez', message: 'I’d be happy to hear from you.', footer: 'Contact', title: 'Contact | Jules Derbez'
@@ -33,7 +32,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     },
     fr: {
-      nav: ['Projets', 'Documents', 'Parcours', 'Contact'],
+      nav: ['Projets', 'Compétences', 'Parcours', 'Contact'],
       page: {
         home: {
           eyebrow: 'Ingénierie · Design · Innovation',
@@ -52,9 +51,8 @@ document.addEventListener('DOMContentLoaded', () => {
           ],
           contact: 'Pour en savoir plus sur les projets, contactez-moi →', title: 'Projets | Jules Derbez'
         },
-        files: {
-          eyebrow: 'Documents', heading: 'Documents à télécharger', footer: 'Documents',
-          names: ['Présentation du portfolio', 'Résumé technique', 'Conception SolidWorks'], download: 'Télécharger', title: 'Documents | Jules Derbez'
+        skills: {
+          eyebrow: 'Compétences', heading: 'Compétences techniques', footer: 'Compétences', title: 'Compétences | Jules Derbez'
         },
         contact: {
           eyebrow: 'Contact', heading: 'Contacter Jules Derbez', message: 'N’hésitez pas à me contacter.', footer: 'Contact', title: 'Contact | Jules Derbez'
@@ -103,7 +101,7 @@ document.addEventListener('DOMContentLoaded', () => {
   nav.appendChild(controls);
 
   const path = location.pathname.split('/').pop() || 'index.html';
-  const pageKey = path === 'projects.html' ? 'projects' : path === 'files.html' ? 'files' : path === 'contact.html' ? 'contact' : 'home';
+  const pageKey = path === 'projects.html' ? 'projects' : path === 'skills.html' ? 'skills' : path === 'contact.html' ? 'contact' : 'home';
   const navLinks = [...document.querySelectorAll('.nav-links a')];
   const languageSwitch = controls.querySelector('[data-control="language"]');
   const themeSwitch = controls.querySelector('[data-control="theme"]');
@@ -141,14 +139,12 @@ document.addEventListener('DOMContentLoaded', () => {
         image.alt = language === 'fr' ? image.dataset.altFr : image.dataset.altEn;
       });
       setText('#contact', data.page.projects.contact);
-    } else if (pageKey === 'files') {
-      setText('.section-heading h1', data.page.files.heading);
-      document.querySelectorAll('.file-item h3').forEach((node, index) => {
-        if (data.page.files.names[index]) node.textContent = data.page.files.names[index];
+    } else if (pageKey === 'skills') {
+      document.querySelectorAll('[data-page-en][data-page-fr]').forEach((node) => {
+        node.textContent = language === 'fr' ? node.dataset.pageFr : node.dataset.pageEn;
       });
-      document.querySelectorAll('.file-item a').forEach((node) => {
-        node.textContent = data.page.files.download;
-        node.setAttribute('aria-label', data.page.files.download);
+      document.querySelectorAll('[data-rating-en][data-rating-fr]').forEach((node) => {
+        node.setAttribute('aria-label', language === 'fr' ? node.dataset.ratingFr : node.dataset.ratingEn);
       });
     } else if (pageKey === 'contact') {
       setText('.section-heading h1', data.page.contact.heading);

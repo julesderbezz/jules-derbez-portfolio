@@ -1,10 +1,11 @@
-# Adding a downloadable file
+# Downloadable files
 
-Place downloadable files in `files/documents/`. Then edit `files/files.html` and
-replace a placeholder link with a relative path, for example:
+Place any downloadable files you want to share in `files/documents/`. Add a
+descriptive link from the relevant project page using a relative path, for
+example:
 
 ```html
-<a href="documents/my-project.pdf" download>Download</a>
+<a href="../files/documents/my-project.pdf" download>Download the project report</a>
 ```
 
-Keep the link's visible title and `aria-label` descriptive for accessibility.
+The former Files page has been replaced by the Skills page.
