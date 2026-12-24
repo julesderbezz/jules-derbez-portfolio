@@ -4,6 +4,9 @@
 .skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
 .skill-card { min-width: 0; padding: 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); box-shadow: 0 4px 14px rgba(23, 23, 23, .025); }
 .skill-card h3 { margin: 0; font-size: 1rem; letter-spacing: -.03em; }
+.skill-name { display: inline-flex; align-items: center; gap: 12px; }
+.skill-icon { flex: none; width: 38px; height: 38px; padding: 8px; border-radius: 10px; background: var(--primary-soft); color: var(--primary); fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+html[data-theme="dark"] .skill-icon { background: rgba(125, 178, 255, .14); }
 .skill-card p { margin: 8px 0 0; color: var(--muted); }
 .skill-card-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
 .skill-level { padding: 2px 10px; border: 1px solid var(--primary); border-radius: 999px; background: var(--primary-soft); color: var(--primary-hover); font-size: .75rem; font-weight: 700; white-space: nowrap; }
