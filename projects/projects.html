@@ -7,6 +7,26 @@
     <title>Projects | Jules Derbez</title>
     <link rel="stylesheet" href="../assets/css/style.css" />
     <link rel="stylesheet" href="projects.css" />
+    <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Projects | Jules Derbez" />
+    <meta property="og:description" content="Selected projects by Jules Derbez." />
+    <meta property="og:url" content="https://julesderbezz.github.io/jules-derbez-portfolio/projects/projects.html" />
+    <meta property="og:image" content="https://julesderbezz.github.io/jules-derbez-portfolio/assets/images/apercu.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="../assets/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      // Applique le thème avant l'affichage pour éviter un flash.
+      (function () {
+        var theme = null;
+        try { theme = localStorage.getItem('portfolio-theme'); } catch (_) {}
+        if (theme !== 'light' && theme !== 'dark') theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
   </head>
   <body data-page="projects">
     <div class="page-shell">
@@ -18,30 +38,30 @@
         <div class="section-heading"><p class="eyebrow">Selected work</p><h1>Projects and case studies</h1></div>
         <div class="project-grid">
           <article class="project-card robot-card">
-            <div class="project-header"><span class="tag">Robotique</span><span class="dot"></span></div>
-            <h3>Robot mobile télécommandé et autonome de collecte de colis</h3>
-            <p>Robot mobile conçu pour se déplacer de façon télécommandée ou autonome et collecter des colis.</p>
-            <img class="project-image" src="images/robot-mobile/robot-suiveur-de-ligne.png" width="1214" height="1295" alt="Robot mobile télécommandé et autonome de collecte de colis" data-alt-en="Remote-controlled and autonomous mobile parcel collection robot" data-alt-fr="Robot mobile télécommandé et autonome de collecte de colis" />
+            <div class="project-header"><span class="tag" data-page-en="Robotics" data-page-fr="Robotique">Robotics</span><span class="dot"></span></div>
+            <h2>Remote-controlled and autonomous mobile parcel collection robot</h2>
+            <p>A mobile robot designed to collect parcels under remote control or autonomously.</p>
+            <img class="project-image" src="images/robot-mobile/robot-suiveur-de-ligne.webp" width="1000" height="1067" alt="Remote-controlled and autonomous mobile parcel collection robot" data-alt-en="Remote-controlled and autonomous mobile parcel collection robot" data-alt-fr="Robot mobile télécommandé et autonome de collecte de colis" />
           </article>
           <article id="budget-variance-project" class="project-card">
             <div class="project-header"><span class="tag">Excel</span><span class="dot"></span></div>
-            <h3>Automated budget variance visualization tool (internship)</h3>
+            <h2>Automated budget variance visualization tool (internship)</h2>
             <p>Development of an automated budget variance visualization tool during an internship.</p>
-            <img class="project-image" src="images/budget-variance/budget-variance-dashboard.png" width="1642" height="802" alt="Budget variance analysis dashboard" data-alt-en="Budget variance analysis dashboard" data-alt-fr="Tableau de bord d’analyse des écarts budgétaires" />
+            <img class="project-image" src="images/budget-variance/budget-variance-dashboard.webp" width="1642" height="802" alt="Budget variance analysis dashboard" data-alt-en="Budget variance analysis dashboard" data-alt-fr="Tableau de bord d’analyse des écarts budgétaires" />
           </article>
           <article id="dartboard-project" class="project-card dartboard-card">
             <div class="project-header"><span class="tag">SolidWorks</span><span class="dot"></span></div>
-            <h3 class="dartboard-title">Cible de fléchettes escamotable</h3>
-            <p class="dartboard-description">Conception mécanique et étude du système.</p>
+            <h2 class="dartboard-title">Retractable dartboard</h2>
+            <p class="dartboard-description">Mechanical design and study of the system.</p>
             <a class="project-link" href="https://drive.google.com/drive/folders/1qQsGQdyGymlroSEjVWBL9ShL-gKXJTU0?usp=sharing" target="_blank" rel="noreferrer" data-project-link data-en="View project →" data-fr="Voir le projet →">View project →</a>
-            <img class="project-image" src="images/cible-flechette/cibleflechette.png" width="799" height="745" alt="Retractable dartboard designed in SolidWorks" data-alt-en="Retractable dartboard designed in SolidWorks" data-alt-fr="Cible de fléchettes escamotable conçue avec SolidWorks" />
+            <img class="project-image" src="images/cible-flechette/cibleflechette.webp" width="799" height="745" alt="Retractable dartboard designed in SolidWorks" data-alt-en="Retractable dartboard designed in SolidWorks" data-alt-fr="Cible de fléchettes escamotable conçue avec SolidWorks" loading="lazy" />
           </article>
           <article class="project-card tipe-card">
             <div class="project-header"><span class="tag">TIPE</span><span class="dot"></span></div>
-            <h3>Modeling the Toutatis attraction (Parc Astérix)</h3>
+            <h2>Modeling the Toutatis attraction (Parc Astérix)</h2>
             <p>Study and replication of an LSM-type magnetic launch system.</p>
             <a class="project-link" href="https://drive.google.com/file/d/101gfV4jgnbd7Wv5uXkZh19UkXg7Wo_-w/view?usp=sharing" target="_blank" rel="noreferrer" data-project-link data-en="View project →" data-fr="Voir le projet →">View project →</a>
-            <img class="project-image" src="images/tipe/imageTIPE.png" width="511" height="304" alt="Prototype du moteur linéaire réalisé pour le TIPE" />
+            <img class="project-image" src="images/tipe/imageTIPE.webp" width="511" height="304" alt="Linear motor prototype built for the TIPE project" data-alt-en="Linear motor prototype built for the TIPE project" data-alt-fr="Prototype du moteur linéaire réalisé pour le TIPE" loading="lazy" />
           </article>
         </div>
         <p id="contact" class="project-contact"><span class="contact-lead">For project details, </span><a href="../contact/contact.html"><strong>get in touch →</strong></a></p>

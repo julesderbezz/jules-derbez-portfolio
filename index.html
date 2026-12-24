@@ -3,12 +3,29 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Jules Derbez portfolio showcasing engineering, design, and technical projects." />
+    <meta name="description" content="Portfolio of Jules Derbez, engineering student at Icam Lille: mechanical, electronic and digital projects." />
     <title>Jules Derbez | Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Jules Derbez | Portfolio" />
+    <meta property="og:description" content="Portfolio of Jules Derbez, engineering student at Icam Lille: mechanical, electronic and digital projects." />
+    <meta property="og:url" content="https://julesderbezz.github.io/jules-derbez-portfolio/" />
+    <meta property="og:image" content="https://julesderbezz.github.io/jules-derbez-portfolio/assets/images/apercu.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="assets/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      // Applique le thème avant l'affichage pour éviter un flash.
+      (function () {
+        var theme = null;
+        try { theme = localStorage.getItem('portfolio-theme'); } catch (_) {}
+        if (theme !== 'light' && theme !== 'dark') theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
   </head>
   <body data-page="home">
     <div class="page-shell">
@@ -29,7 +46,7 @@
             <div class="hero-copy">
               <p class="eyebrow">Engineering · Design · Innovation</p>
               <h1>Jules Derbez</h1>
-              <p class="lead">I’m Jules Derbez, a multidisciplinary creator focused on engineering, design, and practical problem-solving. This portfolio highlights my work across design documentation, product ideas, and technical projects.</p>
+              <p class="lead">Engineering student at Icam Lille, I design and build projects combining mechanics, electronics and digital tools: a mobile robot, a linear motor, a retractable dartboard and a data analysis tool.</p>
               <div class="cta-row">
                 <a class="button primary" href="projects/projects.html">View projects</a>
                 <a class="button secondary" href="contact/contact.html">Get in touch</a>

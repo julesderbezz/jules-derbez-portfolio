@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
       page: {
         home: {
           eyebrow: 'Engineering · Design · Innovation',
-          lead: 'I’m Jules Derbez, a student in engineering. This portfolio highlights my work across design documentation, product ideas, and technical projects.',
+          lead: 'Engineering student at Icam Lille, I design and build projects combining mechanics, electronics and digital tools: a mobile robot, a linear motor, a retractable dartboard and a data analysis tool.', description: 'Portfolio of Jules Derbez, engineering student at Icam Lille: mechanical, electronic and digital projects.',
           primary: 'View projects', secondary: 'Get in touch', footer: 'Portfolio', social: 'Social links', title: 'Jules Derbez | Portfolio'
         },
         projects: {
@@ -23,7 +23,7 @@ document.addEventListener('DOMContentLoaded', () => {
           contactLead: 'For project details, ', contactLink: 'get in touch →', description: 'Selected projects by Jules Derbez.', title: 'Projects | Jules Derbez'
         },
         skills: {
-          eyebrow: 'Skills', heading: 'Technical skills', footer: 'Skills', title: 'Skills | Jules Derbez'
+          eyebrow: 'Skills', heading: 'Technical skills', footer: 'Skills', description: 'Technical skills, software proficiency, and languages of Jules Derbez.', title: 'Skills | Jules Derbez'
         },
         career: {
           title: 'Career | Jules Derbez', description: 'Education, professional experience, and activities of Jules Derbez',
@@ -81,7 +81,7 @@ document.addEventListener('DOMContentLoaded', () => {
           }
         },
         contact: {
-          eyebrow: 'Contact', heading: 'Contact Jules Derbez', message: 'I’d be happy to hear from you.', footer: 'Contact', title: 'Contact | Jules Derbez'
+          eyebrow: 'Contact', heading: 'Contact Jules Derbez', message: 'I’d be happy to hear from you.', footer: 'Contact', description: 'Contact Jules Derbez.', title: 'Contact | Jules Derbez'
         }
       }
     },
@@ -90,7 +90,7 @@ document.addEventListener('DOMContentLoaded', () => {
       page: {
         home: {
           eyebrow: 'Ingénierie · Design · Innovation',
-          lead: 'Je suis Jules Derbez, créateur pluridisciplinaire passionné par l’ingénierie, le design et la résolution de problèmes concrets. Ce portfolio présente mes travaux en documentation de conception, idées de produits et projets techniques.',
+          lead: 'Élève ingénieur à l’Icam Lille, je conçois et réalise des projets mêlant mécanique, électronique et numérique : robot mobile, moteur linéaire, cible escamotable, outil d’analyse de données.', description: 'Portfolio de Jules Derbez, élève ingénieur à l’Icam Lille : projets de mécanique, d’électronique et de numérique.',
           primary: 'Voir les projets', secondary: 'Me contacter', footer: 'Portfolio', social: 'Liens sociaux', title: 'Jules Derbez | Portfolio'
         },
         projects: {
@@ -105,7 +105,7 @@ document.addEventListener('DOMContentLoaded', () => {
           contactLead: 'Pour en savoir plus sur les projets, ', contactLink: 'contactez-moi →', description: 'Projets sélectionnés de Jules Derbez.', title: 'Projets | Jules Derbez'
         },
         skills: {
-          eyebrow: 'Compétences', heading: 'Compétences techniques', footer: 'Compétences', title: 'Compétences | Jules Derbez'
+          eyebrow: 'Compétences', heading: 'Compétences techniques', footer: 'Compétences', description: 'Compétences techniques, logiciels et langues de Jules Derbez.', title: 'Compétences | Jules Derbez'
         },
         career: {
           title: 'Parcours | Jules Derbez', description: 'Formation, expériences professionnelles et engagements de Jules Derbez.',
@@ -163,35 +163,11 @@ document.addEventListener('DOMContentLoaded', () => {
           }
         },
         contact: {
-          eyebrow: 'Contact', heading: 'Contacter Jules Derbez', message: 'N’hésitez pas à me contacter.', footer: 'Contact', title: 'Contact | Jules Derbez'
+          eyebrow: 'Contact', heading: 'Contacter Jules Derbez', message: 'N’hésitez pas à me contacter.', footer: 'Contact', description: 'Contacter Jules Derbez.', title: 'Contact | Jules Derbez'
         }
       }
     }
   };
-
-  const style = document.createElement('style');
-  style.textContent = `
-    .nav { gap: 18px; }
-    .nav-controls { display: flex; align-items: center; gap: 8px; margin-left: auto; }
-    .segmented-switch { --switch-count: 2; position: relative; isolation: isolate; display: grid; grid-template-columns: repeat(2, minmax(36px, 1fr)); align-items: center; min-height: 38px; padding: 3px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); cursor: pointer; }
-    .segmented-switch::before { content: ''; position: absolute; z-index: -1; top: 3px; bottom: 3px; left: 3px; width: calc((100% - 6px) / 2); border-radius: 999px; background: var(--primary); transition: transform .2s ease; }
-    .segmented-switch[data-value='en']::before, .segmented-switch[data-value='dark']::before { transform: translateX(100%); }
-    .switch-option { display: grid; place-items: center; min-width: 36px; min-height: 30px; padding: 0 7px; color: var(--muted); font-size: .68rem; font-weight: 700; line-height: 1; transition: color .2s ease; }
-    .segmented-switch[data-value='fr'] .switch-option[data-option='fr'], .segmented-switch[data-value='en'] .switch-option[data-option='en'], .segmented-switch[data-value='light'] .switch-option[data-option='light'], .segmented-switch[data-value='dark'] .switch-option[data-option='dark'] { color: var(--on-primary); }
-    .segmented-switch:focus-visible { outline: 3px solid rgba(59, 130, 246, .4); outline-offset: 3px; }
-    html[data-theme='dark'] { color-scheme: dark; --bg: #111827; --bg-soft: #1f2937; --panel: #1f2937; --panel-strong: #273449; --line: rgba(226, 232, 240, .16); --text: #f3f4f6; --muted: #c0c8d4; --primary: #7db2ff; --primary-hover: #a4c9ff; --on-primary: #111827; }
-    html[data-theme='dark'] body { background: linear-gradient(180deg, #1a2433 0, transparent 220px), var(--bg); }
-    html[data-theme='dark'] .topbar { background: rgba(17, 24, 39, .9); }
-    html[data-theme='dark'] .section.alt { background: rgba(255, 255, 255, .025); }
-    html[data-theme='dark'] .project-card, html[data-theme='dark'] .file-item, html[data-theme='dark'] .contact-box, html[data-theme='dark'] .button.secondary { background: var(--panel); }
-    html[data-theme='dark'] .footer { background: rgba(17, 24, 39, .72); }
-    html[data-theme='dark'] .button.primary { color: #111827; }
-    html[data-theme='dark'] .button.primary:hover { background: #a4c9ff; }
-    html[data-theme='dark'] .project-card a:hover, html[data-theme='dark'] .file-item a:hover, html[data-theme='dark'] .contact-links a:hover { color: #a4c9ff; }
-    @media (max-width: 520px) { .nav-controls { gap: 6px; } .segmented-switch { grid-template-columns: repeat(2, minmax(32px, 1fr)); } .switch-option { min-width: 32px; padding: 0 6px; } }
-    @media (prefers-reduced-motion: reduce) { .segmented-switch::before, .switch-option { transition: none; } }
-  `;
-  document.head.appendChild(style);
 
   const nav = document.querySelector('.nav');
   if (!nav) return;
@@ -233,6 +209,10 @@ document.addEventListener('DOMContentLoaded', () => {
       setText('.footer-row p:last-child', data.page[pageKey].footer);
     }
 
+    document.querySelectorAll('[data-page-en][data-page-fr]').forEach((node) => {
+      node.textContent = language === 'fr' ? node.dataset.pageFr : node.dataset.pageEn;
+    });
+
     if (pageKey === 'home') {
       setText('.lead', data.page.home.lead);
       setText('.cta-row .primary', data.page.home.primary);
@@ -241,7 +221,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (social) social.setAttribute('aria-label', data.page.home.social);
     } else if (pageKey === 'projects') {
       setText('.section-heading h1', data.page.projects.heading);
-      document.querySelectorAll('.project-card h3').forEach((node, index) => {
+      document.querySelectorAll('.project-card h2').forEach((node, index) => {
         if (data.page.projects.titles[index]) node.textContent = data.page.projects.titles[index];
       });
       document.querySelectorAll('.project-card > p').forEach((node, index) => {
@@ -256,9 +236,6 @@ document.addEventListener('DOMContentLoaded', () => {
       setText('#contact .contact-lead', data.page.projects.contactLead);
       setText('#contact strong', data.page.projects.contactLink);
     } else if (pageKey === 'skills') {
-      document.querySelectorAll('[data-page-en][data-page-fr]').forEach((node) => {
-        node.textContent = language === 'fr' ? node.dataset.pageFr : node.dataset.pageEn;
-      });
       document.querySelectorAll('[data-rating-en][data-rating-fr]').forEach((node) => {
         node.setAttribute('aria-label', language === 'fr' ? node.dataset.ratingFr : node.dataset.ratingEn);
       });
@@ -279,7 +256,6 @@ document.addEventListener('DOMContentLoaded', () => {
     languageSwitch.dataset.value = language;
     languageSwitch.setAttribute('aria-checked', String(language === 'en'));
     languageSwitch.setAttribute('aria-label', `Language: ${language === 'en' ? 'English' : 'French'}. Click to switch to ${language === 'en' ? 'French' : 'English'}`);
-    try { localStorage.setItem('portfolio-language', language); } catch (_) { /* Storage may be disabled. */ }
   }
 
   function applyTheme(theme) {
@@ -287,20 +263,32 @@ document.addEventListener('DOMContentLoaded', () => {
     themeSwitch.dataset.value = theme;
     themeSwitch.setAttribute('aria-checked', String(theme === 'dark'));
     themeSwitch.setAttribute('aria-label', `Theme: ${theme}. Click to switch to ${theme === 'light' ? 'dark' : 'light'}`);
-    try { localStorage.setItem('portfolio-theme', theme); } catch (_) { /* Storage may be disabled. */ }
   }
 
-  languageSwitch.addEventListener('click', () => applyLanguage(languageSwitch.dataset.value === 'en' ? 'fr' : 'en'));
-  themeSwitch.addEventListener('click', () => applyTheme(themeSwitch.dataset.value === 'dark' ? 'light' : 'dark'));
+  // Seul un choix fait avec les boutons est mémorisé.
+  function save(key, value) {
+    try { localStorage.setItem(key, value); } catch (_) { /* Stockage indisponible. */ }
+  }
+  function saved(key) {
+    try { return localStorage.getItem(key); } catch (_) { return null; }
+  }
 
-  let language = 'en';
-  let theme = 'light';
-  try {
-    language = localStorage.getItem('portfolio-language') || language;
-    theme = localStorage.getItem('portfolio-theme') || theme;
-  } catch (_) { /* Storage may be disabled. */ }
-  if (!translations[language]) language = 'en';
-  if (!['light', 'dark'].includes(theme)) theme = 'light';
-  applyTheme(theme);
-  applyLanguage(language);
+  languageSwitch.addEventListener('click', () => {
+    const language = languageSwitch.dataset.value === 'en' ? 'fr' : 'en';
+    applyLanguage(language);
+    save('portfolio-language', language);
+  });
+  themeSwitch.addEventListener('click', () => {
+    const theme = themeSwitch.dataset.value === 'dark' ? 'light' : 'dark';
+    applyTheme(theme);
+    save('portfolio-theme', theme);
+  });
+
+  // Première visite : langue du navigateur et thème de l'appareil.
+  const browserLanguage = (navigator.language || 'en').toLowerCase().startsWith('fr') ? 'fr' : 'en';
+  const deviceTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  const language = saved('portfolio-language');
+  const theme = saved('portfolio-theme');
+  applyTheme(['light', 'dark'].includes(theme) ? theme : deviceTheme);
+  applyLanguage(translations[language] ? language : browserLanguage);
 });

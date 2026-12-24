@@ -7,6 +7,26 @@
     <title>Skills | Jules Derbez</title>
     <link rel="stylesheet" href="../assets/css/style.css" />
     <link rel="stylesheet" href="skills.css" />
+    <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Skills | Jules Derbez" />
+    <meta property="og:description" content="Technical skills, software proficiency, and languages of Jules Derbez." />
+    <meta property="og:url" content="https://julesderbezz.github.io/jules-derbez-portfolio/skills/skills.html" />
+    <meta property="og:image" content="https://julesderbezz.github.io/jules-derbez-portfolio/assets/images/apercu.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="../assets/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      // Applique le thème avant l'affichage pour éviter un flash.
+      (function () {
+        var theme = null;
+        try { theme = localStorage.getItem('portfolio-theme'); } catch (_) {}
+        if (theme !== 'light' && theme !== 'dark') theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
   </head>
   <body data-page="skills">
     <div class="page-shell">
@@ -47,7 +67,7 @@
           <h2 id="languages-heading" data-page-en="Languages" data-page-fr="Langues">Languages</h2>
           <div class="skills-grid languages-grid">
             <article class="skill-card"><h3 data-page-en="French" data-page-fr="Français">French</h3><p data-page-en="Native" data-page-fr="Langue maternelle">Native</p></article>
-            <article class="skill-card"><h3 data-page-en="English" data-page-fr="Anglais">English</h3><p data-page-en="Bilingual · C2 (TOEIC 965)" data-page-fr="Bilingue · C2 (TOEIC 965)">Bilingual · C2 (TOEIC 965)</p></article>
+            <article class="skill-card"><h3 data-page-en="English" data-page-fr="Anglais">English</h3><p data-page-en="Bilingual · TOEIC 965/990" data-page-fr="Bilingue · TOEIC 965/990">Bilingual · TOEIC 965/990</p></article>
             <article class="skill-card"><h3 data-page-en="German" data-page-fr="Allemand">German</h3><p data-page-en="B1" data-page-fr="B1">B1</p></article>
           </div>
         </section>
