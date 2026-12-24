@@ -1,0 +1,12 @@
+name: Vérifier les liens
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  liens:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/scripts/verifier_liens.py
