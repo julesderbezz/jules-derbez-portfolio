@@ -235,10 +235,6 @@ document.addEventListener('DOMContentLoaded', () => {
       });
       setText('#contact .contact-lead', data.page.projects.contactLead);
       setText('#contact strong', data.page.projects.contactLink);
-    } else if (pageKey === 'skills') {
-      document.querySelectorAll('[data-rating-en][data-rating-fr]').forEach((node) => {
-        node.setAttribute('aria-label', language === 'fr' ? node.dataset.ratingFr : node.dataset.ratingEn);
-      });
     } else if (pageKey === 'career') {
       const career = data.page.career;
       document.querySelectorAll('[data-i18n]').forEach((node) => {
