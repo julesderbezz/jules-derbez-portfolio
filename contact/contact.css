@@ -2,7 +2,7 @@
 .contact-box { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 28px 24px; border: 1px solid var(--line); border-radius: 18px; background: #fff; box-shadow: var(--shadow); }
 .contact-links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 16px; color: var(--muted); font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; }
 .contact-links a { font-weight: 700; color: var(--primary); }
-.contact-links a:hover { color: #1d4ed8; }
+.contact-links a:hover { color: var(--primary-hover); }
 @media (max-width: 780px) {
   .contact-box { grid-template-columns: 1fr; display: grid; }
   .contact-links { justify-content: flex-start; }

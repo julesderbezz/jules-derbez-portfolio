@@ -13,13 +13,12 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         projects: {
           eyebrow: 'Selected work', heading: 'Projects and case studies', footer: 'Projects',
-          titles: ['Remote-controlled and autonomous mobile parcel collection robot', 'Automated budget variance visualization tool (internship)', 'Cible de fléchettes escamotable', 'Modeling the Toutatis attraction (Parc Astérix)', 'Systems Thinking'],
+          titles: ['Remote-controlled and autonomous mobile parcel collection robot', 'Automated budget variance visualization tool (internship)', 'Cible de fléchettes escamotable', 'Modeling the Toutatis attraction (Parc Astérix)'],
           descriptions: [
             'A mobile robot designed to collect parcels under remote control or autonomously.',
             'Development of an automated budget variance visualization tool during an internship.',
             'Mechanical design of a retractable dartboard.',
-            'Study and replication of an LSM-type magnetic launch system.',
-            'Iterative concept development connecting requirements, design, and prototyping.'
+            'Study and replication of an LSM-type magnetic launch system.'
           ],
           contact: 'For project details, get in touch →', title: 'Projects | Jules Derbez'
         },
@@ -41,13 +40,12 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         projects: {
           eyebrow: 'Réalisations', heading: 'Projets et études de cas', footer: 'Projets',
-          titles: ['Robot mobile télécommandé et autonome de collecte de colis', 'Création d’un outil de visualisation automatisant l’analyse des écarts budgétaires (stage)', 'Cible de fléchettes escamotable', 'Modélisation de l’attraction Toutatis (Parc Astérix)', 'Approche systémique'],
+          titles: ['Robot mobile télécommandé et autonome de collecte de colis', 'Création d’un outil de visualisation automatisant l’analyse des écarts budgétaires (stage)', 'Cible de fléchettes escamotable', 'Modélisation de l’attraction Toutatis (Parc Astérix)'],
           descriptions: [
             'Robot mobile conçu pour se déplacer de façon télécommandée ou autonome et collecter des colis.',
             'Création d’un outil automatisé de visualisation des écarts budgétaires lors d’un stage.',
             'Conception mécanique d’une cible de fléchettes escamotable.',
-            'Étude et reproduction d’un lanceur magnétique de type LSM.',
-            'Développement itératif d’un concept reliant besoins, conception et prototypage.'
+            'Étude et reproduction d’un lanceur magnétique de type LSM.'
           ],
           contact: 'Pour en savoir plus sur les projets, contactez-moi →', title: 'Projets | Jules Derbez'
         },
@@ -69,9 +67,9 @@ document.addEventListener('DOMContentLoaded', () => {
     .segmented-switch::before { content: ''; position: absolute; z-index: -1; top: 3px; bottom: 3px; left: 3px; width: calc((100% - 6px) / 2); border-radius: 999px; background: var(--primary); transition: transform .2s ease; }
     .segmented-switch[data-value='en']::before, .segmented-switch[data-value='dark']::before { transform: translateX(100%); }
     .switch-option { display: grid; place-items: center; min-width: 36px; min-height: 30px; padding: 0 7px; color: var(--muted); font-size: .68rem; font-weight: 700; line-height: 1; transition: color .2s ease; }
-    .segmented-switch[data-value='fr'] .switch-option[data-option='fr'], .segmented-switch[data-value='en'] .switch-option[data-option='en'], .segmented-switch[data-value='light'] .switch-option[data-option='light'], .segmented-switch[data-value='dark'] .switch-option[data-option='dark'] { color: #fff; }
+    .segmented-switch[data-value='fr'] .switch-option[data-option='fr'], .segmented-switch[data-value='en'] .switch-option[data-option='en'], .segmented-switch[data-value='light'] .switch-option[data-option='light'], .segmented-switch[data-value='dark'] .switch-option[data-option='dark'] { color: var(--on-primary); }
     .segmented-switch:focus-visible { outline: 3px solid rgba(59, 130, 246, .4); outline-offset: 3px; }
-    html[data-theme='dark'] { color-scheme: dark; --bg: #111827; --bg-soft: #1f2937; --panel: #1f2937; --panel-strong: #273449; --line: rgba(226, 232, 240, .16); --text: #f3f4f6; --muted: #c0c8d4; --primary: #7db2ff; }
+    html[data-theme='dark'] { color-scheme: dark; --bg: #111827; --bg-soft: #1f2937; --panel: #1f2937; --panel-strong: #273449; --line: rgba(226, 232, 240, .16); --text: #f3f4f6; --muted: #c0c8d4; --primary: #7db2ff; --primary-hover: #a4c9ff; --on-primary: #111827; }
     html[data-theme='dark'] body { background: linear-gradient(180deg, #1a2433 0, transparent 220px), var(--bg); }
     html[data-theme='dark'] .topbar { background: rgba(17, 24, 39, .9); }
     html[data-theme='dark'] .section.alt { background: rgba(255, 255, 255, .025); }
@@ -80,7 +78,6 @@ document.addEventListener('DOMContentLoaded', () => {
     html[data-theme='dark'] .button.primary { color: #111827; }
     html[data-theme='dark'] .button.primary:hover { background: #a4c9ff; }
     html[data-theme='dark'] .project-card a:hover, html[data-theme='dark'] .file-item a:hover, html[data-theme='dark'] .contact-links a:hover { color: #a4c9ff; }
-    @media (max-width: 780px) { .nav-controls { margin-left: 0; } }
     @media (max-width: 520px) { .nav-controls { gap: 6px; } .segmented-switch { grid-template-columns: repeat(2, minmax(32px, 1fr)); } .switch-option { min-width: 32px; padding: 0 6px; } }
     @media (prefers-reduced-motion: reduce) { .segmented-switch::before, .switch-option { transition: none; } }
   `;

@@ -29,6 +29,6 @@
 .references-panel span { color: var(--muted); font-size: .9rem; }
 .career-social { display: flex; flex-wrap: wrap; gap: 18px; }
 .career-social a { color: var(--primary); font-weight: 700; }
-.career-social a:hover { color: #1d4ed8; }
+.career-social a:hover { color: var(--primary-hover); }
 html[data-theme='dark'] .career-panel { background: var(--panel); }
 @media (max-width: 700px) { .career-columns { grid-template-columns: 1fr; gap: 0; } }
