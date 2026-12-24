@@ -197,20 +197,29 @@ document.addEventListener('DOMContentLoaded', () => {
   function applyLanguage(language) {
     const data = translations[language];
     document.documentElement.lang = language;
-    document.title = data.page[pageKey].title;
+    // Les pages de projet portent leurs textes dans le HTML ; les autres utilisent la liste ci-dessus.
+    const suffix = language === 'fr' ? 'Fr' : 'En';
+    const page = data.page[pageKey] || {
+      title: `${document.body.dataset[`title${suffix}`]} | Jules Derbez`,
+      description: document.body.dataset[`description${suffix}`]
+    };
+    document.title = page.title;
     nav.setAttribute('aria-label', data.navLabel);
     const description = document.querySelector('meta[name="description"]');
-    if (description && data.page[pageKey].description) description.setAttribute('content', data.page[pageKey].description);
+    if (description && page.description) description.setAttribute('content', page.description);
     navLinks.forEach((link, index) => {
       if (data.nav[index]) link.textContent = data.nav[index];
     });
-    if (pageKey !== 'career') {
-      setText('.eyebrow', data.page[pageKey].eyebrow);
-      setText('.footer-row p:last-child', data.page[pageKey].footer);
+    if (pageKey !== 'career' && pageKey !== 'project') {
+      setText('.eyebrow', page.eyebrow);
+      setText('.footer-row p:last-child', page.footer);
     }
 
     document.querySelectorAll('[data-page-en][data-page-fr]').forEach((node) => {
       node.textContent = language === 'fr' ? node.dataset.pageFr : node.dataset.pageEn;
+    });
+    document.querySelectorAll('.project-image[data-alt-en][data-alt-fr]').forEach((image) => {
+      image.alt = language === 'fr' ? image.dataset.altFr : image.dataset.altEn;
     });
 
     if (pageKey === 'home') {
@@ -226,9 +235,6 @@ document.addEventListener('DOMContentLoaded', () => {
       });
       document.querySelectorAll('.project-card > p').forEach((node, index) => {
         if (data.page.projects.descriptions[index]) node.textContent = data.page.projects.descriptions[index];
-      });
-      document.querySelectorAll('.project-image[data-alt-en][data-alt-fr]').forEach((image) => {
-        image.alt = language === 'fr' ? image.dataset.altFr : image.dataset.altEn;
       });
       document.querySelectorAll('[data-project-link]').forEach((link) => {
         link.textContent = language === 'fr' ? link.dataset.fr : link.dataset.en;

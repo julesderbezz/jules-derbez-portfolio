@@ -25,3 +25,13 @@
 @media (max-width: 360px) {
   .project-card { scroll-margin-top: 160px; }
 }
+
+/* Pages de projet */
+.project-detail { max-width: 900px; }
+.project-back { margin: 0 0 32px; }
+.project-detail .lead { margin-bottom: 0; }
+.project-detail .project-image { max-height: 480px; margin: 0 0 36px; }
+.project-facts { display: grid; gap: 26px; }
+.project-facts h2 { margin: 0 0 6px; color: var(--primary); font-size: 1.1rem; letter-spacing: -.03em; }
+.project-facts p { margin: 0; max-width: 72ch; }
+.project-detail-link { margin: 32px 0 0; }

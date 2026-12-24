@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="An interactive Excel tool that explains the gap between two budgets." />
+    <title>Budget variance analysis tool | Jules Derbez</title>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="projects.css" />
+    <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Budget variance analysis tool | Jules Derbez" />
+    <meta property="og:description" content="An interactive Excel tool that explains the gap between two budgets." />
+    <meta property="og:url" content="https://julesderbezz.github.io/jules-derbez-portfolio/projects/outil-budget.html" />
+    <meta property="og:image" content="https://julesderbezz.github.io/jules-derbez-portfolio/assets/images/apercu.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="../assets/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      // Applique le thème avant l'affichage pour éviter un flash.
+      (function () {
+        var theme = null;
+        try { theme = localStorage.getItem('portfolio-theme'); } catch (_) {}
+        if (theme !== 'light' && theme !== 'dark') theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+  </head>
+  <body data-page="project" data-title-en="Budget variance analysis tool" data-title-fr="Outil d’analyse des écarts budgétaires" data-description-en="An interactive Excel tool that explains the gap between two budgets." data-description-fr="Un outil Excel interactif qui explique l’écart entre deux budgets.">
+    <div class="page-shell">
+      <header class="topbar"><nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="../index.html"><span class="brand-mark">JD</span><span>Jules Derbez</span></a>
+        <div class="nav-links"><a href="projects.html" aria-current="true">Projects</a><a href="../skills/skills.html">Skills</a><a href="../career/career.html">Career</a><a href="../contact/contact.html">Contact</a></div>
+      </nav></header>
+      <main class="section alt"><article class="container project-detail">
+        <p class="project-back"><a class="project-link" href="projects.html" data-page-en="← All projects" data-page-fr="← Tous les projets">← All projects</a></p>
+        <div class="section-heading"><p class="eyebrow" data-page-en="Excel" data-page-fr="Excel">Excel</p><h1 data-page-en="Budget variance analysis tool" data-page-fr="Outil d’analyse des écarts budgétaires">Budget variance analysis tool</h1><p class="lead" data-page-en="An interactive Excel tool that explains the gap between two budgets." data-page-fr="Un outil Excel interactif qui explique l’écart entre deux budgets.">An interactive Excel tool that explains the gap between two budgets.</p></div>
+        <img class="project-image" src="images/budget-variance/budget-variance-dashboard.webp" width="1642" height="802" alt="Budget variance analysis dashboard" data-alt-en="Budget variance analysis dashboard" data-alt-fr="Tableau de bord d’analyse des écarts budgétaires" />
+        <div class="project-facts">
+          <section><h2 data-page-en="Need" data-page-fr="Besoin">Need</h2><p data-page-en="Quickly understand what changed between two budgets, without having to contact each country or region." data-page-fr="Comprendre rapidement ce qui a changé entre deux budgets, sans devoir solliciter chaque pays ou région.">Quickly understand what changed between two budgets, without having to contact each country or region.</p></section>
+          <section><h2 data-page-en="My role" data-page-fr="Mon rôle">My role</h2><p data-page-en="During a six-week internship, I designed the tool, from the data structure to the user guide." data-page-fr="Pendant un stage de six semaines, j’ai conçu l’outil, de la structure des données au mode d’emploi.">During a six-week internship, I designed the tool, from the data structure to the user guide.</p></section>
+          <section><h2 data-page-en="Solution" data-page-fr="Solution">Solution</h2><p data-page-en="An interactive workbook with filters and waterfall charts (charts showing step by step what raises or lowers a total)." data-page-fr="Un fichier interactif avec des filtres et des graphiques en cascade (ils montrent, étape par étape, ce qui augmente ou diminue un total).">An interactive workbook with filters and waterfall charts (charts showing step by step what raises or lowers a total).</p></section>
+          <section><h2 data-page-en="Result" data-page-fr="Résultat">Result</h2><p data-page-en="Information gathered in one place, and a tool delivered with a user guide so the team can keep using it." data-page-fr="L’information est réunie au même endroit, et l’outil est livré avec un mode d’emploi pour que l’équipe puisse continuer à l’utiliser.">Information gathered in one place, and a tool delivered with a user guide so the team can keep using it.</p></section>
+          <section><h2 data-page-en="Tools" data-page-fr="Outils">Tools</h2><p data-page-en="Excel: advanced formulas, drop-down filters, charts" data-page-fr="Excel : formules avancées, filtres déroulants, graphiques">Excel: advanced formulas, drop-down filters, charts</p></section>
+        </div>
+      </article></main>
+      <footer class="footer"><div class="container footer-row"><p>© <span id="year"></span> Jules Derbez</p><p data-page-en="Projects" data-page-fr="Projets">Projects</p></div></footer>
+    </div>
+    <script src="../assets/js/script.js"></script>
+  </body>
+</html>

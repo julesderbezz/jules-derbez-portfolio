@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A robot that collects small parcels, under remote control or autonomously." />
+    <title>Mobile parcel collection robot | Jules Derbez</title>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="projects.css" />
+    <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mobile parcel collection robot | Jules Derbez" />
+    <meta property="og:description" content="A robot that collects small parcels, under remote control or autonomously." />
+    <meta property="og:url" content="https://julesderbezz.github.io/jules-derbez-portfolio/projects/robot-mobile.html" />
+    <meta property="og:image" content="https://julesderbezz.github.io/jules-derbez-portfolio/assets/images/apercu.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="../assets/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      // Applique le thème avant l'affichage pour éviter un flash.
+      (function () {
+        var theme = null;
+        try { theme = localStorage.getItem('portfolio-theme'); } catch (_) {}
+        if (theme !== 'light' && theme !== 'dark') theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+  </head>
+  <body data-page="project" data-title-en="Mobile parcel collection robot" data-title-fr="Robot mobile de collecte de colis" data-description-en="A robot that collects small parcels, under remote control or autonomously." data-description-fr="Un robot qui collecte de petits colis, en mode télécommandé ou autonome.">
+    <div class="page-shell">
+      <header class="topbar"><nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="../index.html"><span class="brand-mark">JD</span><span>Jules Derbez</span></a>
+        <div class="nav-links"><a href="projects.html" aria-current="true">Projects</a><a href="../skills/skills.html">Skills</a><a href="../career/career.html">Career</a><a href="../contact/contact.html">Contact</a></div>
+      </nav></header>
+      <main class="section alt"><article class="container project-detail">
+        <p class="project-back"><a class="project-link" href="projects.html" data-page-en="← All projects" data-page-fr="← Tous les projets">← All projects</a></p>
+        <div class="section-heading"><p class="eyebrow" data-page-en="Robotics" data-page-fr="Robotique">Robotics</p><h1 data-page-en="Mobile parcel collection robot" data-page-fr="Robot mobile de collecte de colis">Mobile parcel collection robot</h1><p class="lead" data-page-en="A robot that collects small parcels, under remote control or autonomously." data-page-fr="Un robot qui collecte de petits colis, en mode télécommandé ou autonome.">A robot that collects small parcels, under remote control or autonomously.</p></div>
+        <img class="project-image" src="images/robot-mobile/robot-suiveur-de-ligne.webp" width="1000" height="1067" alt="Remote-controlled and autonomous mobile parcel collection robot" data-alt-en="Remote-controlled and autonomous mobile parcel collection robot" data-alt-fr="Robot mobile télécommandé et autonome de collecte de colis" />
+        <div class="project-facts">
+          <section><h2 data-page-en="Need" data-page-fr="Besoin">Need</h2><p data-page-en="Design a mobile robot able to move under remote control or autonomously and collect three parcels, weighing less than 300 g in total." data-page-fr="Concevoir un robot mobile capable de se déplacer en mode télécommandé ou autonome et de collecter trois colis, pour moins de 300 g au total.">Design a mobile robot able to move under remote control or autonomously and collect three parcels, weighing less than 300 g in total.</p></section>
+          <section><h2 data-page-en="My role" data-page-fr="Mon rôle">My role</h2><p data-page-en="I was in charge of the 3D design and of the parcel-carrying module, from calculations to design." data-page-fr="J’étais chargé de la conception 3D et du module porteur de colis, des calculs jusqu’à la conception.">I was in charge of the 3D design and of the parcel-carrying module, from calculations to design.</p></section>
+          <section><h2 data-page-en="Solution" data-page-fr="Solution">Solution</h2><p data-page-en="A parcel-carrying module, sized by calculation and modelled in 3D, mounted on a motorised wheeled base." data-page-fr="Un module porteur de colis, dimensionné par le calcul et modélisé en 3D, monté sur une base roulante motorisée.">A parcel-carrying module, sized by calculation and modelled in 3D, mounted on a motorised wheeled base.</p></section>
+          <section><h2 data-page-en="Result" data-page-fr="Résultat">Result</h2><p data-page-en="A physical prototype combining mechanics, electronics and motorisation." data-page-fr="Un prototype réel qui réunit mécanique, électronique et motorisation.">A physical prototype combining mechanics, electronics and motorisation.</p></section>
+          <section><h2 data-page-en="Tools" data-page-fr="Outils">Tools</h2><p data-page-en="3D design, mechanical calculations, prototyping" data-page-fr="Conception 3D, calculs mécaniques, prototypage">3D design, mechanical calculations, prototyping</p></section>
+        </div>
+      </article></main>
+      <footer class="footer"><div class="container footer-row"><p>© <span id="year"></span> Jules Derbez</p><p data-page-en="Projects" data-page-fr="Projets">Projects</p></div></footer>
+    </div>
+    <script src="../assets/js/script.js"></script>
+  </body>
+</html>
