@@ -35,3 +35,6 @@
 .project-facts h2 { margin: 0 0 6px; color: var(--primary); font-size: 1.1rem; letter-spacing: -.03em; }
 .project-facts p { margin: 0; max-width: 72ch; }
 .project-detail-link { margin: 32px 0 0; }
+.project-drawing { margin: 36px 0 0; }
+.project-drawing h2 { margin: 0 0 12px; color: var(--primary); font-size: 1.1rem; letter-spacing: -.03em; }
+.project-detail .project-drawing .project-image { max-height: none; margin: 0 0 12px; }
