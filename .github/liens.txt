@@ -1,5 +1,4 @@
 # Adresses externes autorisées, une par ligne. À modifier seulement quand un lien change volontairement.
-https://drive.google.com/drive/folders/1qQsGQdyGymlroSEjVWBL9ShL-gKXJTU0?usp=sharing
 https://github.com/julesderbezz
 https://www.linkedin.com/in/jules-derbez-9a6353280/
 mailto:jules.derbez@gmail.com
